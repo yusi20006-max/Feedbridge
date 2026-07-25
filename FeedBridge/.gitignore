@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+.env
+logs/
+cache/
+media/
+dist/
+build/
+.venv/
+
+# vendored Go fetcher build artifacts
+fetcher/fetch
+fetcher/fetch.exe
+fetcher/go.sum
